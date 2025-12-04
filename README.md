@@ -1,1 +1,1 @@
-# nextjscourse
+# nextjs
